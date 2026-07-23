@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1765334692 source:d:\bai code blocks\nhap\main.cpp
+	<iostream>
+	<string>
+	<algorithm>
+
